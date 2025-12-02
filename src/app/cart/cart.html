@@ -1,0 +1,40 @@
+<!-- src/app/cart/cart.component.html -->
+<div class="cart-container">
+    <!-- Header with Cart Icon and Badge -->
+    <header class="header">
+        <h1>Mini Cart App</h1>
+
+        <div class="cart-icon">
+            <span>My cart</span>
+            <span class="cart-badge">{{ cartItemsCount }}</span>
+        </div>
+    </header>
+
+    <!-- Cart content -->
+    <h2>Your Cart</h2>
+    <div class="card-item-container">
+        @if(cartItems.length > 0) {
+        @for(item of cartItems;track item.id){
+
+        <div class="cart-item">
+
+            <h3 class="item-name">{{ item.name }}</h3>
+            <span class="item-quantity">x{{ item.quantity }}</span>
+            <span class="item-price">{{ item.price }} Rs</span>
+
+            <span div class="item-actions">
+                <button (click)="addItem(item)" class="remove-btn">Add To card</button>
+                <!-- <button (click)="removeItem(item.id)" class="remove-btn">Remove</button> -->
+            </span>
+
+        </div>
+
+        }
+        }
+
+        @else {
+        <p>Your cart is empty.</p>
+        }
+
+
+    </div>

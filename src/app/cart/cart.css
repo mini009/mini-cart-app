@@ -1,0 +1,123 @@
+/* src/app/cart/cart.component.css */
+.cart-container {
+    /* max-width: 600px; */
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    
+  }
+  .card-item-container{
+    /* display: flex;
+    flex-wrap: wrap;
+    gap: 25px; /* Space between cards 
+  justify-content: space-between;  */
+  display: grid;
+  grid-template-columns: auto;
+  grid-template-rows: auto;
+  gap:20px 20px;
+  margin:20px;
+  grid-template-columns: repeat(4, 1fr);
+   
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 8px 8px 0 0;
+  }
+  
+  header h1 {
+    margin: 0;
+  }
+  
+ 
+  
+  .material-icons {
+    font-size: 32px;
+  }
+  
+  h2 {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .empty-cart {
+    text-align: center;
+    font-size: 18px;
+    color: #888;
+  }
+  
+  .cart-item {
+    display: flex;
+    flex-direction: column; /* Stack the content vertically */
+    justify-content: flex-start; /* Align content to the top */
+    align-items: flex-start; /* Align content to the left */
+    padding: 15px;
+    background-color: #fff;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    min-width:200px;
+    /* width: 75%; */
+  }
+  
+  .item-actions{
+    display: flex;
+    flex-wrap: wrap; /* Allow items to wrap into multiple rows */
+    gap: 50px; /* Space between cards (flex items) */
+    justify-content: space-between; /* Space out cards evenly across the container */
+    margin-top: 20px;
+  }
+  
+  .remove-btn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .remove-btn:hover {
+    background-color: #d32f2f;
+  }
+  
+  .cart-total {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: right;
+  }
+
+  
+  .cart-icon {
+    display: flex; /* Use flexbox to align the text and badge horizontally */
+    align-items: center; /* Vertically center the text and badge */
+    gap: 10px; /* Add some space between "My Cart" text and the badge */
+    font-size: 16px; /* Set font size for "My Cart" text */
+    font-weight: bold; /* Make the text bold */
+    color: #333; /* Text color */
+   
+  }
+  
+  /* Style the badge */
+  .cart-badge {
+    position: relative;
+    background-color: #f44336; /* Red background for the badge */
+    color: white; /* White text */
+    border-radius: 50%; /* Make the badge circular */
+    padding: 5px 10px; /* Padding for the badge */
+    font-size: 12px; /* Smaller font for the badge */
+    font-weight: bold; /* Make the badge number bold */
+    min-width: 20px; /* Ensure the badge has a minimum width */
+    min-height: 20px; /* Ensure the badge is circular */
+    display: flex; /* Use flexbox inside the badge */
+    align-items: center; /* Vertically center the number inside the badge */
+    justify-content: center; /* Horizontally center the number inside the badge */
+  }
+  

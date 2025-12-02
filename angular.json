@@ -16,10 +16,12 @@
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
             "assets": [
+               "src/assets/jsons",
               {
                 "glob": "**/*",
                 "input": "public"
               }
+             
             ],
             "styles": [
               "src/styles.css"
